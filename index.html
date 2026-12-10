@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HX24 CCTV &amp; Security | Compare Camera Systems</title>
+    <meta name="description" content="Professional wired & wireless CCTV camera installations in Halifax & Calderdale. Compare Bullet, Tinted Dome, and Turret cameras and book your free site visit with zero monthly fees.">
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #f5f5f7;
+            --header-bg: #0b0b0d;
+            --header-border: #242429;
+            --text: #1d1d1f;
+            --muted: #6e6e73;
+            --border: #d2d2d7;
+            --blue: #0071e3;
+            --blue-hover: #0077ed;
+            --whatsapp: #25d366;
+            --whatsapp-hover: #20bd5a;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.45;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Full Black Header matching logo */
+        .top-bar {
+            background-color: var(--header-bg);
+            border-bottom: 1px solid var(--header-border);
+            color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            width: 100%;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 14px 0;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-shrink: 0;
+        }
+
+        .brand-logo {
+            height: 46px;
+            width: auto;
+            display: block;
+            object-fit: contain;
+        }
+
+        .brand-text {
+            line-height: 1.28;
+        }
+
+        .brand-text strong {
+            display: block;
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: #ffffff;
+            letter-spacing: -0.01em;
+        }
+
+        .brand-text span {
+            display: block;
+            font-size: 0.76rem;
+            color: #a1a1a6;
+        }
+
+        .header-nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+        }
+
+        .nav-link {
+            color: #e5e5ea;
+            text-decoration: none;
+            font-size: 0.86rem;
+            font-weight: 500;
+            padding: 7px 11px;
+            border-radius: 8px;
+            white-space: nowrap;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            background-color: #1c1c21;
+            color: #ffffff;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .contact-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            color: #d1d1d6;
+            text-decoration: none;
+            font-size: 0.84rem;
+            font-weight: 500;
+            white-space: nowrap;
+            transition: color 0.2s ease;
+        }
+
+        .contact-pill:hover {
+            color: #ffffff;
+        }
+
+        .ig-icon {
+            width: 15px;
+            height: 15px;
+            flex-shrink: 0;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .header-cta {
+            background-color: var(--blue);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.84rem;
+            font-weight: 600;
+            padding: 8px 15px;
+            border-radius: 980px;
+            white-space: nowrap;
+            transition: background-color 0.2s ease;
+        }
+
+        .header-cta:hover {
+            background-color: var(--blue-hover);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 52px 0 36px;
+        }
+
+        .hero-eyebrow {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 {
+            font-size: clamp(1.8rem, 4.6vw, 3rem);
+            font-weight: 600;
+            letter-spacing: -0.025em;
+            line-height: 1.1;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            color: var(--muted);
+            max-width: 580px;
+            margin: 0 auto 18px;
+        }
+
+        .hero-link {
+            color: var(--blue);
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        .hero-link:hover {
+            text-decoration: underline;
+        }
+
+        /* 3-Column Comparison Grid — Fits cleanly in frame on Desktop, iPad, and Mobile */
+        .compare-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 28px;
+            align-items: stretch;
+        }
+
+        .camera-header {
+            text-align: center;
+            padding-bottom: 28px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 0;
+        }
+
+        .camera-img-box {
+            height: 185px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            padding: 6px;
+        }
+
+        .camera-img-box img {
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+        }
+
+        .camera-header h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            letter-spacing: -0.015em;
+            margin-bottom: 6px;
+            line-height: 1.2;
+        }
+
+        .best-for {
+            font-size: 0.88rem;
+            color: var(--muted);
+            margin-bottom: 16px;
+            max-width: 260px;
+            line-height: 1.4;
+        }
+
+        .best-for strong {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        /* Pushes dropdown + button to identical horizontal alignment across all 3 columns */
+        .cam-controls {
+            margin-top: auto;
+            width: 100%;
+            max-width: 230px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .cam-tier-wrap {
+            width: 100%;
+        }
+
+        .cam-tier-wrap label {
+            display: block;
+            font-size: 0.72rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--muted);
+            margin-bottom: 5px;
+            text-align: center;
+        }
+
+        .tier-select {
+            width: 100%;
+            max-width: 100%;
+            padding: 9px 10px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-size: 0.86rem;
+            font-weight: 500;
+            font-family: inherit;
+            color: var(--text);
+            background-color: var(--surface);
+            cursor: pointer;
+            outline: none;
+            text-overflow: ellipsis;
+            transition: border-color 0.2s ease;
+        }
+
+        .tier-select:focus {
+            border-color: var(--blue);
+        }
+
+        .pill-btn {
+            display: inline-block;
+            background-color: var(--blue);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 500;
+            padding: 9px 20px;
+            border-radius: 980px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .pill-btn:hover {
+            background-color: var(--blue-hover);
+        }
+
+        /* Summary Bar + Master Budget Filter */
+        .summary-section {
+            padding: 40px 0 56px;
+        }
+
+        .summary-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-heading {
+            font-size: 1.6rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .master-filter {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .master-filter label {
+            font-size: 0.86rem;
+            font-weight: 600;
+            color: var(--muted);
+        }
+
+        .master-filter select {
+            padding: 9px 14px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            font-family: inherit;
+            color: var(--text);
+            background-color: #ffffff;
+            cursor: pointer;
+            outline: none;
+            max-width: 100%;
+        }
+
+        .master-filter select:focus {
+            border-color: var(--blue);
+        }
+
+        /* Feature Rows */
+        .feature-row-label {
+            font-size: 0.76rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--blue);
+            text-align: center;
+            margin-bottom: 14px;
+        }
+
+        .spec-row-wrap {
+            padding: 24px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .spec-row-wrap:last-child {
+            border-bottom: none;
+        }
+
+        .spec-row {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 28px;
+            text-align: center;
+            align-items: start;
+        }
+
+        .spec-cell {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 0 6px;
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+
+        .spec-badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 3px 9px;
+            border-radius: 980px;
+            background-color: var(--surface);
+            color: var(--muted);
+            margin-bottom: 8px;
+            white-space: nowrap;
+        }
+
+        .spec-badge.popular {
+            background-color: #e8f2ff;
+            color: var(--blue);
+        }
+
+        .spec-badge.pro {
+            background-color: #1d1d1f;
+            color: #ffffff;
+        }
+
+        .spec-title {
+            font-size: 0.98rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: var(--text);
+            line-height: 1.25;
+        }
+
+        .spec-desc {
+            font-size: 0.85rem;
+            color: var(--muted);
+            max-width: 260px;
+            line-height: 1.4;
+        }
+
+        /* About Us Section */
+        .about-section {
+            padding: 60px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 1fr;
+            gap: 36px;
+            align-items: center;
+        }
+
+        .about-section h2 {
+            font-size: 1.85rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+        }
+
+        .about-section p {
+            color: var(--muted);
+            font-size: 0.96rem;
+            margin-bottom: 14px;
+        }
+
+        .about-cards {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .mini-card {
+            background-color: var(--surface);
+            border-radius: 16px;
+            padding: 18px;
+        }
+
+        .mini-card strong {
+            display: block;
+            font-size: 0.98rem;
+            margin-bottom: 4px;
+            color: var(--text);
+        }
+
+        .mini-card span {
+            font-size: 0.84rem;
+            color: var(--muted);
+        }
+
+        /* Book Free Visit Form Section */
+        .booking-wrapper {
+            padding: 32px 0 80px;
+        }
+
+        .booking-card {
+            max-width: 620px;
+            margin: 0 auto;
+            background-color: var(--surface);
+            border-radius: 24px;
+            padding: 44px 36px;
+        }
+
+        .booking-card h2 {
+            font-size: clamp(1.55rem, 4vw, 1.95rem);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        .booking-card .booking-sub {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 28px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 4px;
+            min-width: 0;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.84rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: var(--text);
+        }
+
+        .form-group select,
+        .form-group input {
+            width: 100%;
+            padding: 13px 14px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            font-size: 0.96rem;
+            font-family: inherit;
+            background-color: #ffffff;
+            color: var(--text);
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        .form-group select:focus,
+        .form-group input:focus {
+            border-color: var(--blue);
+        }
+
+        .btn-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 15px 20px;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            text-align: center;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        .btn:active {
+            transform: scale(0.99);
+        }
+
+        .btn-whatsapp {
+            background-color: var(--whatsapp);
+            color: #ffffff;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: var(--whatsapp-hover);
+        }
+
+        .btn-email {
+            background-color: var(--blue);
+            color: #ffffff;
+        }
+
+        .btn-email:hover {
+            background-color: var(--blue-hover);
+        }
+
+        .form-note {
+            text-align: center;
+            font-size: 0.82rem;
+            color: var(--muted);
+            margin-top: 14px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--header-bg);
+            color: #a1a1a6;
+            padding: 36px 0;
+            font-size: 0.88rem;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .footer-links a {
+            color: #e5e5ea;
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .footer-links a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        /* iPad & Tablet Layout (up to 1024px) */
+        @media (max-width: 1024px) {
+            .header-inner {
+                flex-wrap: wrap;
+                row-gap: 12px;
+            }
+
+            .header-nav {
+                order: 3;
+                width: 100%;
+                padding-top: 10px;
+                border-top: 1px solid var(--header-border);
+                gap: 12px;
+            }
+
+            .compare-grid,
+            .spec-row {
+                gap: 20px;
+            }
+
+            .camera-img-box {
+                height: 160px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 28px;
+            }
+        }
+
+        /* Mobile Layout (up to 680px) — Keeps all 3 cameras neatly in frame without sideways scrolling */
+        @media (max-width: 680px) {
+            .container {
+                padding: 0 12px;
+            }
+
+            .header-inner {
+                justify-content: center;
+                padding: 12px 0;
+                row-gap: 10px;
+            }
+
+            .header-left {
+                width: 100%;
+                justify-content: center;
+                gap: 10px;
+            }
+
+            .brand-logo {
+                height: 40px;
+            }
+
+            .brand-text strong {
+                font-size: 0.92rem;
+            }
+
+            .brand-text span {
+                font-size: 0.72rem;
+            }
+
+            .header-right {
+                width: 100%;
+                justify-content: center;
+                gap: 10px;
+                flex-wrap: wrap;
+            }
+
+            .header-nav {
+                gap: 4px;
+                padding-top: 8px;
+            }
+
+            .nav-link {
+                font-size: 0.8rem;
+                padding: 6px 8px;
+            }
+
+            .hero {
+                padding: 34px 0 26px;
+            }
+
+            .compare-grid,
+            .spec-row {
+                gap: 8px;
+            }
+
+            .camera-header {
+                padding-bottom: 20px;
+            }
+
+            .camera-img-box {
+                height: 92px;
+                margin-bottom: 10px;
+                padding: 2px;
+            }
+
+            .camera-header h2 {
+                font-size: 0.92rem;
+                margin-bottom: 4px;
+            }
+
+            .best-for {
+                font-size: 0.7rem;
+                line-height: 1.3;
+                margin-bottom: 10px;
+            }
+
+            .cam-controls {
+                gap: 8px;
+            }
+
+            .cam-tier-wrap label {
+                font-size: 0.62rem;
+            }
+
+            .tier-select {
+                font-size: 0.72rem;
+                padding: 7px 4px;
+                border-radius: 8px;
+            }
+
+            .pill-btn {
+                width: 100%;
+                font-size: 0.74rem;
+                padding: 8px 6px;
+            }
+
+            .summary-section {
+                padding: 28px 0 42px;
+            }
+
+            .summary-bar {
+                flex-direction: column;
+                align-items: stretch;
+                text-align: center;
+                gap: 10px;
+            }
+
+            .section-heading {
+                font-size: 1.35rem;
+            }
+
+            .master-filter {
+                justify-content: center;
+            }
+
+            .master-filter select {
+                width: 100%;
+                font-size: 0.86rem;
+            }
+
+            .spec-row-wrap {
+                padding: 18px 0;
+            }
+
+            .feature-row-label {
+                font-size: 0.7rem;
+                margin-bottom: 10px;
+            }
+
+            .spec-cell {
+                padding: 0 2px;
+            }
+
+            .spec-badge {
+                font-size: 0.62rem;
+                padding: 2px 6px;
+                margin-bottom: 6px;
+            }
+
+            .spec-title {
+                font-size: 0.78rem;
+            }
+
+            .spec-desc {
+                font-size: 0.69rem;
+                line-height: 1.32;
+            }
+
+            .about-section {
+                padding: 44px 0;
+            }
+
+            .about-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .booking-wrapper {
+                padding: 20px 0 60px;
+            }
+
+            .booking-card {
+                padding: 28px 18px;
+                border-radius: 20px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-links {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Full Black Header (Logo Left + Nav + Contact Details & Instagram Icon) -->
+    <header class="top-bar">
+        <div class="container header-inner">
+            <div class="header-left">
+                <a href="#">
+                    <img src="Images/hx24-logo.png" alt="HX24 CCTV & Security Logo" class="brand-logo">
+                </a>
+                <div class="brand-text">
+                    <strong>HX24 CCTV &amp; Security</strong>
+                    <span>Halifax &amp; Calderdale &bull; No Monthly Fees</span>
+                </div>
+            </div>
+
+            <nav class="header-nav" aria-label="Main Navigation">
+                <a href="#compare" class="nav-link">Cameras</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#book-visit" class="nav-link">Contact Us</a>
+            </nav>
+
+            <div class="header-right">
+                <a href="tel:+447553409800" class="contact-pill">07553 409800</a>
+                <a href="https://instagram.com/hx24.co.uk" target="_blank" rel="noopener noreferrer" class="contact-pill" aria-label="HX24 on Instagram">
+                    <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    @hx24.co.uk
+                </a>
+                <a href="#book-visit" class="header-cta">Book Free Visit</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero -->
+        <section class="hero" id="compare">
+            <p class="hero-eyebrow">HX24 CCTV Systems</p>
+            <h1>Compare camera styles &amp; budgets.</h1>
+            <p>Step 1: Pick your camera shape. Step 2: Choose Budget, Smart Color, or Pro features inside each camera.</p>
+            <a href="#book-visit" class="hero-link">Book your free site visit &rsaquo;</a>
+        </section>
+
+        <!-- 3-Column Camera Cards (Always side-by-side inside the frame) -->
+        <section class="compare-grid" aria-label="Camera Models">
+            <!-- Column 1: Bullet -->
+            <div class="camera-header">
+                <div class="camera-img-box">
+                    <img src="Images/bullet-camera.png" alt="HX24 Bullet Camera">
+                </div>
+                <h2>Bullet Camera</h2>
+                <p class="best-for"><strong>Best for:</strong> Driveways, gardens &amp; strong deterrence.</p>
+                <div class="cam-controls">
+                    <div class="cam-tier-wrap">
+                        <label for="tier-bullet">Select Spec</label>
+                        <select id="tier-bullet" class="tier-select" onchange="renderSpecs()">
+                            <option value="budget">Budget</option>
+                            <option value="mid" selected>Smart Color</option>
+                            <option value="pro">Pro Active</option>
+                        </select>
+                    </div>
+                    <button type="button" class="pill-btn" onclick="selectCamera('Bullet Camera', 'tier-bullet')">Select Bullet</button>
+                </div>
+            </div>
+
+            <!-- Column 2: Tinted Dome -->
+            <div class="camera-header">
+                <div class="camera-img-box">
+                    <img src="Images/dome-camera.png" alt="HX24 Tinted Dome Camera">
+                </div>
+                <h2>Tinted Dome</h2>
+                <p class="best-for"><strong>Best for:</strong> Entrances, shops &amp; vandal-proof ceilings.</p>
+                <div class="cam-controls">
+                    <div class="cam-tier-wrap">
+                        <label for="tier-dome">Select Spec</label>
+                        <select id="tier-dome" class="tier-select" onchange="renderSpecs()">
+                            <option value="budget">Budget</option>
+                            <option value="mid" selected>Smart Color</option>
+                            <option value="pro">Pro Active</option>
+                        </select>
+                    </div>
+                    <button type="button" class="pill-btn" onclick="selectCamera('Tinted Dome Camera', 'tier-dome')">Select Dome</button>
+                </div>
+            </div>
+
+            <!-- Column 3: Turret -->
+            <div class="camera-header">
+                <div class="camera-img-box">
+                    <img src="Images/turret-camera.png" alt="HX24 Turret Camera">
+                </div>
+                <h2>Turret Camera</h2>
+                <p class="best-for"><strong>Best for:</strong> House walls, eaves &amp; glare-free night vision.</p>
+                <div class="cam-controls">
+                    <div class="cam-tier-wrap">
+                        <label for="tier-turret">Select Spec</label>
+                        <select id="tier-turret" class="tier-select" onchange="renderSpecs()">
+                            <option value="budget">Budget</option>
+                            <option value="mid" selected>Smart Color</option>
+                            <option value="pro">Pro Active</option>
+                        </select>
+                    </div>
+                    <button type="button" class="pill-btn" onclick="selectCamera('Turret Camera', 'tier-turret')">Select Turret</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Summary & Market Features -->
+        <section class="summary-section" id="features" aria-label="Feature Comparison">
+            <div class="summary-bar">
+                <h2 class="section-heading">Features Summary</h2>
+                <div class="master-filter">
+                    <label for="masterTier">Switch all cameras:</label>
+                    <select id="masterTier" onchange="setAllTiers(this.value)">
+                        <option value="budget">Low Budget / Essential</option>
+                        <option value="mid" selected>Mid-Range / Smart Color</option>
+                        <option value="pro">High Budget / Active Deterrence</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Rendered dynamically via JS -->
+            <div id="specRowsContainer"></div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about-section" id="about">
+            <div class="about-grid">
+                <div>
+                    <h2>About HX24</h2>
+                    <p>We supply and fit clean, reliable CCTV camera systems for homes, driveways, and commercial shops across Halifax, Brighouse, Elland, Sowerby Bridge, and Hebden Bridge.</p>
+                    <p>Whether you want a cost-effective starter setup or a full 4K Color Night Vision system with two-way audio and active deterrence, we route every cable neatly, set up your mobile phone app on the day, and never lock you into monthly subscription fees.</p>
+                </div>
+                <div class="about-cards">
+                    <div class="mini-card">
+                        <strong>Tidy Local Fitting</strong>
+                        <span>Clean concealed wiring with weatherproof junction boxes.</span>
+                    </div>
+                    <div class="mini-card">
+                        <strong>Wired &amp; Wireless</strong>
+                        <span>Hardwired PoE for 24/7 reliability or Wi-Fi where cables aren't practical.</span>
+                    </div>
+                    <div class="mini-card">
+                        <strong>Phone Setup Included</strong>
+                        <span>Live view, playback &amp; alerts configured on your iPhone or Android.</span>
+                    </div>
+                    <div class="mini-card">
+                        <strong>&pound;0 Monthly Fees</strong>
+                        <span>Private local hard-drive storage that you own outright.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Book Your Free Visit Form Section -->
+        <section id="book-visit" class="booking-wrapper">
+            <div class="booking-card">
+                <h2>Book your free site visit.</h2>
+                <p class="booking-sub">Tell us what you're looking for—we'll visit your property for free, check blind spots, and recommend the cleanest setup.</p>
+
+                <form id="visitForm" action="https://api.web3forms.com/submit" method="POST">
+
+                    <!-- ========================================================= -->
+                    <!-- PASTE YOUR WEB3FORMS ACCESS KEY INSIDE THE QUOTES BELOW   -->
+                    <!-- ========================================================= -->
+                    <input type="hidden" name="access_key" id="web3Key" value="PASTE_YOUR_KEY_HERE">
+
+                    <input type="hidden" name="subject" value="New Free Site Visit Booking - HX24 Website">
+                    <input type="checkbox" name="botcheck" style="display: none;">
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="model">Camera Style</label>
+                            <select id="model" name="camera_model" required>
+                                <option value="Bullet Camera">Bullet Cameras</option>
+                                <option value="Tinted Dome Camera">Tinted Dome Cameras</option>
+                                <option value="Turret Camera">Turret Cameras</option>
+                                <option value="Mix of Cameras">Mix of Bullet / Dome / Turret</option>
+                                <option value="Not sure - recommend on visit">Not sure &mdash; advise during visit</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tier">Budget / Feature Tier</label>
+                            <select id="tier" name="budget_tier" required>
+                                <option value="Budget / Essential">Low Budget / Essential</option>
+                                <option value="Smart Color (Popular)" selected>Mid-Range / Smart Color</option>
+                                <option value="High-Spec Pro (Active Deterrence)">High Budget / Pro Active</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quantity">Number of Cameras</label>
+                            <select id="quantity" name="camera_count">
+                                <option value="2 Cameras">2 Cameras</option>
+                                <option value="4 Cameras" selected>4 Cameras</option>
+                                <option value="6 Cameras">6 Cameras</option>
+                                <option value="8+ Cameras">8+ Cameras</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="property">Property Type</label>
+                            <select id="property" name="property_type">
+                                <option value="House / Residential">House / Residential</option>
+                                <option value="Shop / Commercial">Shop / Commercial</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required placeholder="e.g. David Smith">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="e.g. 07700 900123">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="postcode">Postcode</label>
+                            <input type="text" id="postcode" name="postcode" required placeholder="e.g. HX1 1AA">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="preferredDay">Preferred Day (Optional)</label>
+                            <input type="text" id="preferredDay" name="preferred_day" placeholder="e.g. Weekday evenings / Sat">
+                        </div>
+                    </div>
+
+                    <div class="btn-stack">
+                        <button type="button" class="btn btn-whatsapp" onclick="sendWhatsApp()">Book Free Visit via WhatsApp (Fastest)</button>
+                        <button type="submit" class="btn btn-email">Book Free Visit via Email</button>
+                    </div>
+                    <p class="form-note">Free, no-obligation site surveys across Halifax, Brighouse, Elland, Sowerby Bridge &amp; Hebden Bridge.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Black Footer with Instagram Icon -->
+    <footer>
+        <div class="container footer-inner">
+            <div>&copy; 2026 HX24 CCTV &amp; Security &bull; Halifax, West Yorkshire</div>
+            <div class="footer-links">
+                <a href="tel:+447553409800">Call: 07553 409800</a>
+                <a href="https://wa.me/447553409800" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a href="https://instagram.com/hx24.co.uk" target="_blank" rel="noopener noreferrer">
+                    <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    @hx24.co.uk
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const cameraSpecs = {
+            bullet: {
+                budget: {
+                    badge: 'Budget',
+                    badgeClass: '',
+                    resolution: ['2MP / 4MP Full HD', 'Clear daytime coverage for front gardens and gates.'],
+                    night: ['Infrared Night Vision', 'Black & white vision up to 25m in total darkness.'],
+                    motion: ['Motion Alerts', 'Instant phone alert whenever movement happens in view.'],
+                    audio: ['Video Only', 'Simple, reliable recording without audio hardware.'],
+                    connection: ['Wired or Wi-Fi', 'Available in low-cost wired or quick Wi-Fi setups.'],
+                    mobile: ['Free Mobile App', 'Live view & playback on iPhone/Android. £0/month.']
+                },
+                mid: {
+                    badge: 'Popular',
+                    badgeClass: 'popular',
+                    resolution: ['5MP / 4K Ultra HD', 'Crisp detail for faces and number plates on driveways.'],
+                    night: ['Colour Night Vision', 'See clothing & car colours at night with Hybrid Light.'],
+                    motion: ['Human & Vehicle AI', 'Ignores rain, wind & pets—alerts only for people or cars.'],
+                    audio: ['Built-In Mic', 'Records clear surrounding audio alongside video.'],
+                    connection: ['Hardwired PoE', 'Single-cable power & data—immune to Wi-Fi dropouts.'],
+                    mobile: ['Smart Alerts App', 'Filter clips by people or cars instantly. £0/month.']
+                },
+                pro: {
+                    badge: 'Pro Active',
+                    badgeClass: 'pro',
+                    resolution: ['True 4K Ultra HD', 'Maximum zoom clarity across long perimeters & yards.'],
+                    night: ['24/7 Colour + Spotlight', 'Bright warm spotlight triggers automatically on intruders.'],
+                    motion: ['Smart Perimeter AI', 'Line-crossing & zone alerts before anyone reaches the door.'],
+                    audio: ['2-Way Audio + Siren', 'Talk live via app + flashing strobe & alarm siren.'],
+                    connection: ['Commercial PoE', '24/7 continuous recording to high-capacity local NVR.'],
+                    mobile: ['Full Remote Control', 'Talk back, trigger sirens & view live anywhere. £0/month.']
+                }
+            },
+            dome: {
+                budget: {
+                    badge: 'Budget',
+                    badgeClass: '',
+                    resolution: ['2MP / 4MP Full HD', 'Wide-angle coverage ideal for porches and indoor entries.'],
+                    night: ['Infrared Night Vision', 'Discreet black & white night recording up to 20m.'],
+                    motion: ['Motion Alerts', 'Records and notifies your phone on doorway movement.'],
+                    audio: ['Video Only', 'Vandal-resistant tinted bubble focused on pure video.'],
+                    connection: ['Wired or Wi-Fi', 'Flexible installation for flats, porches & small shops.'],
+                    mobile: ['Free Mobile App', 'Watch live anytime on iPhone or Android. £0/month.']
+                },
+                mid: {
+                    badge: 'Popular',
+                    badgeClass: 'popular',
+                    resolution: ['5MP / 4K Ultra HD', 'Sharp facial detail at front doors, halls & counters.'],
+                    night: ['Low-Light Colour', 'Clear low-light detail behind smoked privacy glass.'],
+                    motion: ['Human & Vehicle AI', 'Accurate person alerts without false triggers from shadows.'],
+                    audio: ['Built-In Mic', 'Captures clear voice audio at doorways and tills.'],
+                    connection: ['Hardwired PoE', 'Tamper-resistant housing with hidden cable entry.'],
+                    mobile: ['Smart Alerts App', 'Fast clip playback straight from your phone. £0/month.']
+                },
+                pro: {
+                    badge: 'Pro Active',
+                    badgeClass: 'pro',
+                    resolution: ['True 4K Ultra HD', 'Commercial-grade wide clarity with IK10 impact protection.'],
+                    night: ['Smart Hybrid Vision', 'Infrared + colour mode without harsh glare off walls.'],
+                    motion: ['Smart Perimeter AI', 'Detects loitering and unauthorised entry around entrances.'],
+                    audio: ['2-Way Audio Ready', 'Listen and speak to visitors or staff via mobile app.'],
+                    connection: ['Commercial PoE', 'Weatherproof IP67 & vandal-proof IK10 metal dome.'],
+                    mobile: ['Full Remote Control', 'Multi-user mobile & desktop viewing with £0 fees.']
+                }
+            },
+            turret: {
+                budget: {
+                    badge: 'Budget',
+                    badgeClass: '',
+                    resolution: ['2MP / 4MP Full HD', 'Clean all-round home coverage at an affordable price.'],
+                    night: ['Glare-Free IR Vision', 'No dome glass means zero spider or rain glare.'],
+                    motion: ['Motion Alerts', 'Reliable motion alerts sent straight to your smartphone.'],
+                    audio: ['Video Only', 'Compact weatherproof housing for walls and soffits.'],
+                    connection: ['Wired or Wi-Fi', 'Budget-friendly wired or clean wireless installation.'],
+                    mobile: ['Free Mobile App', 'Check your property from anywhere. £0/month.']
+                },
+                mid: {
+                    badge: 'Popular',
+                    badgeClass: 'popular',
+                    resolution: ['5MP / 4K Ultra HD', 'Best-selling all-rounder for UK homes & eaves.'],
+                    night: ['Colour Night Vision', 'Dual LED lights give bright colour video up to 30m.'],
+                    motion: ['Human & Vehicle AI', 'Smart alerts only when a person or vehicle enters.'],
+                    audio: ['Built-In Mic', 'Crisp built-in mic with background noise reduction.'],
+                    connection: ['Hardwired PoE', 'Rock-solid 24/7 recording—no battery charging ever.'],
+                    mobile: ['Smart Alerts App', 'Instant push alerts with snapshot previews. £0/month.']
+                },
+                pro: {
+                    badge: 'Pro Active',
+                    badgeClass: 'pro',
+                    resolution: ['True 4K Ultra HD', 'Razor-sharp wide views day and night with zero glare.'],
+                    night: ['24/7 Smart Hybrid', 'Switches smoothly from IR to colour when people arrive.'],
+                    motion: ['Smart Perimeter AI', 'Custom intrusion zones for driveways, garages & alleys.'],
+                    audio: ['2-Way Audio + Siren', 'Built-in speaker, voice warning, siren & strobe lights.'],
+                    connection: ['Commercial PoE', 'Heavy-duty IP67 metal housing built for UK winters.'],
+                    mobile: ['Full Remote Control', 'Talk live, sound the alarm & save clips. £0/month.']
+                }
+            }
+        };
+
+        const rowDefs = [
+            { key: 'resolution', label: 'Picture Quality' },
+            { key: 'night', label: 'Night Vision & Colour' },
+            { key: 'motion', label: 'Motion Detection & AI' },
+            { key: 'audio', label: 'Audio & Active Deterrence' },
+            { key: 'connection', label: 'Wired / Wireless Connection' },
+            { key: 'mobile', label: 'Mobile Connectivity & Fees' }
+        ];
+
+        function renderSpecs() {
+            const bTier = document.getElementById('tier-bullet').value;
+            const dTier = document.getElementById('tier-dome').value;
+            const tTier = document.getElementById('tier-turret').value;
+
+            const container = document.getElementById('specRowsContainer');
+            let html = '';
+
+            rowDefs.forEach((row, idx) => {
+                const b = cameraSpecs.bullet[bTier];
+                const d = cameraSpecs.dome[dTier];
+                const t = cameraSpecs.turret[tTier];
+
+                html += `
+                    <div class="spec-row-wrap">
+                        <div class="feature-row-label">${row.label}</div>
+                        <div class="spec-row">
+                            <div class="spec-cell">
+                                ${idx === 0 ? `<span class="spec-badge ${b.badgeClass}">${b.badge}</span>` : ''}
+                                <div class="spec-title">${b[row.key][0]}</div>
+                                <p class="spec-desc">${b[row.key][1]}</p>
+                            </div>
+                            <div class="spec-cell">
+                                ${idx === 0 ? `<span class="spec-badge ${d.badgeClass}">${d.badge}</span>` : ''}
+                                <div class="spec-title">${d[row.key][0]}</div>
+                                <p class="spec-desc">${d[row.key][1]}</p>
+                            </div>
+                            <div class="spec-cell">
+                                ${idx === 0 ? `<span class="spec-badge ${t.badgeClass}">${t.badge}</span>` : ''}
+                                <div class="spec-title">${t[row.key][0]}</div>
+                                <p class="spec-desc">${t[row.key][1]}</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            container.innerHTML = html;
+        }
+
+        function setAllTiers(tierValue) {
+            document.getElementById('tier-bullet').value = tierValue;
+            document.getElementById('tier-dome').value = tierValue;
+            document.getElementById('tier-turret').value = tierValue;
+            renderSpecs();
+        }
+
+        function selectCamera(modelName, tierSelectId) {
+            const tierVal = document.getElementById(tierSelectId).value;
+            const tierMap = {
+                budget: 'Budget / Essential',
+                mid: 'Smart Color (Popular)',
+                pro: 'High-Spec Pro (Active Deterrence)'
+            };
+
+            document.getElementById('model').value = modelName;
+            document.getElementById('tier').value = tierMap[tierVal];
+            document.getElementById('book-visit').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function sendWhatsApp() {
+            const model = document.getElementById('model').value;
+            const tier = document.getElementById('tier').value;
+            const quantity = document.getElementById('quantity').value;
+            const property = document.getElementById('property').value;
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const postcode = document.getElementById('postcode').value.trim();
+            const preferredDay = document.getElementById('preferredDay').value.trim();
+
+            if (!name || !postcode) {
+                alert('Please enter your name and postcode so we can arrange your free visit.');
+                return;
+            }
+
+            const phoneNumber = '447553409800';
+            let message = `Hi HX24, I'd like to book a free site visit:\n• Camera Style: ${model}\n• Package Tier: ${tier}\n• Cameras Needed: ${quantity}\n• Property: ${property}\n• Name: ${name}`;
+            if (phone) message += `\n• Phone: ${phone}`;
+            message += `\n• Postcode: ${postcode}`;
+            if (preferredDay) message += `\n• Preferred Day: ${preferredDay}`;
+
+            const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        document.getElementById('visitForm').addEventListener('submit', function(e) {
+            const key = document.getElementById('web3Key').value.trim();
+            if (!key || key === '8878b4e0-3c48-4d7d-ae94-7f07f608c98c') {
+                e.preventDefault();
+            }
+        });
+
+        // Initial render on page load
+        renderSpecs();
+    </script>
+</body>
+</html>
