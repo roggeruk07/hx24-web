@@ -37,6 +37,10 @@ section{padding:56px 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 22px;border-radius:10px;border:2px solid transparent;font:700 16px Montserrat,system-ui,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
 .btn:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #6db3ff;outline-offset:2px}
 .gold{background:var(--gold);color:#0a1324}
+.wag{background:#25d366;color:#0a1324}
+.ty{border-left:4px solid #25d366;padding:20px;background:var(--card)}
+.ty h3{margin:0 0 .4em}
+.ty .row{margin:16px 0}
 .ghost{border-color:rgba(255,255,255,.55);color:#fff}
 .line{border-color:var(--line);color:var(--ink);background:transparent}
 .row{display:flex;flex-wrap:wrap;gap:12px}
@@ -212,7 +216,8 @@ footer p{max-width:none;margin:0 0 8px}
 <section id="quote">
 <div class="w">
 <h2>Get your free quote</h2>
-<p>Tell us what you need and send it on WhatsApp, or call 07553 409800. Only name, phone, postcode and property type are required.</p>
+<div id="fm">
+<p>Tell us what you need, then submit the form or send it on WhatsApp. You can also call 07553 409800. Only name, phone, postcode and property type are required.</p>
 <form id="q" autocomplete="on">
 <label>Your name<input name="n" type="text" autocomplete="name" required></label>
 <label>Phone number<input name="p" type="tel" autocomplete="tel" required></label>
@@ -226,12 +231,22 @@ footer p{max-width:none;margin:0 0 8px}
 <label>Preferred day (optional)<input name="d" type="text" placeholder="e.g. Tuesday afternoon"></label>
 </form>
 <div class="row">
-<a id="wa" class="btn gold" href="https://wa.me/447534420660" target="_blank" rel="noopener">Send on WhatsApp</a>
-<button type="button" id="em" class="btn line">Send by email instead</button>
+<a id="wa" class="btn wag" href="https://wa.me/447534420660" target="_blank" rel="noopener">Send on WhatsApp</a>
+<button type="button" id="em" class="btn gold">Submit this form</button>
 <a class="btn line" href="tel:+447553409800">Call instead</a>
 </div>
-<p class="note" style="margin-top:14px">WhatsApp opens with your details ready to send. The email option sends them straight to HX24. We only use your details to reply to your enquiry.</p>
+<p class="note" style="margin-top:14px">Submit this form sends your details straight to HX24. WhatsApp opens with your details ready to send. We only use your details to reply to your enquiry.</p>
 <p id="st" class="note" role="status" aria-live="polite"></p>
+</div>
+<div id="ty" class="ty" hidden tabindex="-1">
+<h3>Thanks, your request is in</h3>
+<p>We’ve received your details and will contact you shortly. There’s no need to send it again.</p>
+<div class="row">
+<a class="btn gold" href="tel:+447553409800">Call 07553 409800</a>
+<a class="btn wag" href="https://wa.me/447534420660" target="_blank" rel="noopener">Message us on WhatsApp</a>
+</div>
+<p class="note"><a href="#quote" id="again">Need to send a different request?</a></p>
+</div>
 </div>
 </section>
 </main>
@@ -271,9 +286,10 @@ if(d.get("e")){o.email=d.get("e");}o.botcheck=document.getElementById("bc").chec
 em.disabled=true;st.textContent="Sending…";
 fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(o)})
 .then(function(r){return r.json();})
-.then(function(j){if(j.success){st.textContent="Thanks, your request is in. We’ll reply shortly.";f.reset();f.classList.remove("tried");build();}else{st.textContent=fail;}em.disabled=false;})
+.then(function(j){if(j.success){st.textContent="";f.reset();f.classList.remove("tried");build();document.getElementById("fm").hidden=true;var ty=document.getElementById("ty");ty.hidden=false;ty.focus();ty.scrollIntoView({block:"center"});}else{st.textContent=fail;}em.disabled=false;})
 .catch(function(){st.textContent=fail;em.disabled=false;});
 });
+document.getElementById("again").addEventListener("click",function(e){e.preventDefault();document.getElementById("ty").hidden=true;document.getElementById("fm").hidden=false;});
 build();
 })();
 </script>
